@@ -1,1 +1,1 @@
-Welcome to the SJKTCI wiki!
+Welcome to the SJKTCI notes!
