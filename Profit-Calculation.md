@@ -2,7 +2,7 @@ Caranya dengan profit margin, bukan dengan markup
 
 Formulanya adalah
 
-DPP = HPP / (100 - Profit)%
+GPM W = HPP / (100 - Profit)%
 
 Contoh:
 
