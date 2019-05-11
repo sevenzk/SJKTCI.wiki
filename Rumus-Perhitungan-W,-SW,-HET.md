@@ -15,3 +15,9 @@ SW adalah 25% dari HET
 GPM SW = 238.095.23 - 25%
 GPM SW = 178.571.42
 R juga sama dari HET.
+
+
+Harga level 1 (W) = 40% dari HET tertinggi
+Harga level 2 (SW) = 30% dari HET tertinggi
+Harga level 3 (R) = 25% dari HET tertinggi
+Harga level 4 (TO) = HET tertinggi
