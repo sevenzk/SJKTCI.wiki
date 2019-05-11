@@ -1,0 +1,17 @@
+HPP Indon + Profit Margin Wholesale = GPM W
+
+Bagian ini mesti diulang dengan jurus yang dulu rupanya
+eg.
+
+100.000 + 30% = GPM W
+GPM W = 100.000 / 0.7 + (berat * ongkir per KG)
+GPM W = 142.857.14 + (0 * 100rb)
+Dah dari sini baru cari HET.
+
+HET = (142.857.14 / 0.6)
+HET = 238.095.23
+SW adalah 25% dari HET
+
+GPM SW = 238.095.23 - 25%
+GPM SW = 178.571.42
+R juga sama dari HET.
