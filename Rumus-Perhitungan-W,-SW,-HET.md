@@ -10,14 +10,14 @@ Dah dari sini baru cari HET.
 
 HET = (142.857.14 / 0.6)
 HET = 238.095.23
-SW adalah 25% dari HET
+SW adalah 30% dari HET
 
-GPM SW = 238.095.23 - 25%
+GPM SW = 238.095.23 - 30%
 GPM SW = 178.571.42
-R juga sama dari HET.
+RS juga sama dari HET.
 
 
 Harga level 1 (W) = 40% dari HET tertinggi
 Harga level 2 (SW) = 30% dari HET tertinggi
-Harga level 3 (RS) = 25% dari HET tertinggi
+Harga level 3 (RS) = 20% dari HET tertinggi
 Harga level 4 (TO) = HET tertinggi
