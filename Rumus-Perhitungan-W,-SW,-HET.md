@@ -19,5 +19,5 @@ R juga sama dari HET.
 
 Harga level 1 (W) = 40% dari HET tertinggi
 Harga level 2 (SW) = 30% dari HET tertinggi
-Harga level 3 (R) = 25% dari HET tertinggi
+Harga level 3 (RS) = 25% dari HET tertinggi
 Harga level 4 (TO) = HET tertinggi
