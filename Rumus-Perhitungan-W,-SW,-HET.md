@@ -6,7 +6,9 @@ eg.
 100.000 + 30% = GPM W
 
 GPM W = 100.000 / 0.7 + (berat * ongkir per KG)
+
 GPM W = 142.857.14 + (0 * 100rb)
+
 Dah dari sini baru cari HET.
 
 HET = (142.857.14 / 0.6)
